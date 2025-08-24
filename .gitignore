@@ -1,0 +1,16 @@
+# Ignore data files
+/data/shakespeare_char/train.pt
+/data/shakespeare_char/val.pt
+/data/shakespeare_char/vocab.pt
+# Ignore MLflow logs
+/mlruns
+# Ignore training run outputs
+/runs
+# Ignore saved models
+/models
+# Optionally ignore Python cache
+__pycache__/
+*.pyc
+# Ignore temporary files
+*.log
+*.tmp
