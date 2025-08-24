@@ -1,6 +1,6 @@
-# Char-MoE: Character-Level Mixture of Experts Language Model
+## char-moe: Character-Level Mixture of Experts Language Model
 
-Char-MoE is a character-level generative model based on a Mixture of Experts (MoE) Transformer.
+char-moe is a character-level generative model based on a Mixture of Experts (MoE) Transformer.
 Instead of using a single dense feedforward layer per block, Char-MoE activates only the top-k experts per token, improving efficiency while maintaining modeling power.
 
 We tokenize text at the character level, where each symbol (letters, spaces, punctuation) is treated as an atomic token.
